@@ -35,14 +35,14 @@ Libraries: `numpy`, `matplotlib`, `librosa`, `pandas` (all preinstalled in Colab
 ## Results
 | Figure | Content |
 |---|---|
-| `results/waveform_and_spectrum.png` | Waveform and frequency spectrum of the whole clip |
-| `results/spectrogram_512_vs_2048.png` | Spectrograms with window 512 vs 2048 samples |
-| `results/selected_region.png` | Selected time interval and frequency region marked on both spectrograms |
-| `results/rms_energy.png` | Short-time RMS energy with the threshold and selected interval |
+| `results/results/waveform_and_spectrum.png` | Waveform and frequency spectrum of the whole clip |
+| `results/results/spectrogram_512_vs_2048.png` | Spectrograms with window 512 vs 2048 samples |
+| `results/results/selected_region.png` | Selected time interval and frequency region marked on both spectrograms |
+| `results/results/rms_energy.png` | Short-time RMS energy with the threshold and selected interval |
 
-![Waveform and spectrum](results/waveform_and_spectrum.png)
-![Spectrograms](results/spectrogram_512_vs_2048.png)
-![Selected region](results/selected_region.png)
+![Waveform and spectrum](results/results/waveform_and_spectrum.png)
+![Spectrograms](results/results/spectrogram_512_vs_2048.png)
+![Selected region](results/results/selected_region.png)
 
 | Measurement | Value |
 |---|---|
