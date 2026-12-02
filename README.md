@@ -3,7 +3,7 @@
 Digital Signal Processing (IT00BD97-3001), Savonia, 2026
 Author: Hossam Ragab
 
-All assignments are done in MATLAB. Each folder has its own `README.md` with the answers, results and an AI-usage note, the MATLAB script, and the saved figures.
+Each folder has its own `README.md` with the answers, results and an AI-usage note, the code (MATLAB script or Python notebook), and the saved figures.
 
 | Folder | Assignment |
 |---|---|
@@ -13,5 +13,6 @@ All assignments are done in MATLAB. Each folder has its own `README.md` with the
 | [Lecture04](Lecture04) | Lecture 04: Z-Transform and Sample Delays (MATLAB) |
 | [Lecture05](Lecture05) | Lecture 5: Fourier Series, DTFT and DFT (exercise-1 to exercise-4) |
 | [Lecture06](Lecture06) | Lecture 6: Practical Digital Filtering (FIR vs IIR, 50 Hz hum removal) |
+| [Lecture07](Lecture07) | Lecture 7: Audio Analysis and AI, Option C (environmental sound, Python notebook) |
 
 Lab 10 (Low-Light Image Enhancement with a Pretrained SID Model) is in a separate repository: [DSP-Lab10](https://github.com/Hossam7192/DSP-Lab10).
